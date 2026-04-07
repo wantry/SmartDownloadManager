@@ -29,9 +29,7 @@ Smart Download Manager 是一款强大的 Chrome 浏览器扩展，专为文件�
      - [INSTALL.md](INSTALL.md) - Advanced installation options
 
 
-     <img width="668" height="1228" alt="1" src="https://github.com/user-attachments/assets/c4fa093e-2d1e-4818-a4d9-2b38f90e5d80" />
-
-    <img width="2488" height="2028" alt="2" src="https://github.com/user-attachments/assets/b9a3fc5d-fd94-4fba-9b33-5556511dd138" />
+  
 
 
 
